@@ -1,0 +1,169 @@
+/* Page Design */
+body{
+  height: 100vh;
+  color: pink;
+  background-color: indigo;
+  font-family: fantasy;
+  box-sizing: border-box; 
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+button{
+  height: 70px;
+  width: 30%;
+  color: pink;
+  background-color: indigo;
+  font-family: fantasy;
+  border: 2px double orchid; 
+  border-radius: 20px;
+  padding: 7px;
+  box-sizing: border-box;
+  font-size: 20px;
+}
+button:hover{
+  color: #222;
+  background-color: orchid;
+  box-shadow: 0px 0px 10px pink;
+  transition: 0.7s;
+}
+button:active{
+  transform: scale(0.90);
+  
+}
+#p {
+  font-size: 30px;
+}
+#rosesBox{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: row;
+  gap: 5px;
+}
+h1{
+  text-align: center;
+}
+.rose{
+  font-size: 35px;
+}
+#counterBox{
+  padding: 14px;
+  width: 100%;
+  border-radius: 20px;
+  border: 5px double orchid; 
+  box-sizing: border-box; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  gap: 20px;
+}
+#btnBox{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: row;
+  gap: 10px;
+}
+#taskBox{
+  box-sizing: border-box;
+  padding: 14px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 20px;
+}
+#taskAddBtn{
+  width: 40%;
+  font-size: 15px;
+}
+#addedTask{
+  font-size: 15px;
+  white-space: pre-line;
+}
+#List{
+  height: 70px;
+  width: 100%;
+  color: pink;
+  background-color: indigo;
+  font-family: fantasy;
+  border: 2px double orchid; 
+  border-radius: 20px;
+  padding: 7px;
+  box-sizing: border-box;
+  font-size: 20px;
+  outline: none;
+}
+#counts{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 10px;
+}
+input[type="number"]{
+  width: 40%;
+  height: 70px;
+  color: pink;
+  background-color: indigo;
+  font-family: fantasy;
+  border: 2px double orchid; 
+  border-radius: 20px;
+  padding: 7px;
+  box-sizing: border-box;
+  font-size: 20px;
+  outline: none;
+}
+/* Keyframes sections and JS animations */
+@keyframes shadow {
+  from {
+    box-shadow: 0px 0px 10px pink;
+  }
+  50% {
+    box-shadow: 0px 0px 20px pink;
+  }
+  to {
+    box-shadow: 0px 0px 10px pink;
+  }
+}
+.addedClass {
+  animation: shadow 1s 1;
+}
+
+@keyframes rotateClockwise {
+  
+  0%{
+    transform: rotate(0deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+  
+}
+.rotateClockwiseClass {
+  animation: rotateClockwise 1s infinite;
+}
+
+@keyframes oppositeRotation {
+  
+  0%{
+    transform: rotate(0deg);
+  }
+  100%{
+    transform: rotate(-360deg);
+  }
+}
+
+.oppositeRotationClass {
+  animation: oppositeRotation 1s infinite;
+}
